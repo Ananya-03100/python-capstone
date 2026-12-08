@@ -1,0 +1,101 @@
+Student_ID,Student_Name,Subject,Date,Status
+S001,Aarav Sharma,Python,2026-10-01,Present
+S002,Ananya Verma,Python,2026-10-01,Present
+S003,Rohan Mehta,Python,2026-10-01,Present
+S004,Isha Gupta,Python,2026-10-01,Present
+S005,Kabir Singh,Python,2026-10-01,Absent
+S006,Meera Nair,Python,2026-10-01,Present
+S007,Arjun Rao,Python,2026-10-01,Present
+S008,Diya Kapoor,Python,2026-10-01,Present
+S009,Vivaan Das,Python,2026-10-01,Present
+S010,Sara Khan,Python,2026-10-01,Absent
+S001,Aarav Sharma,Mathematics,2026-10-03,Present
+S002,Ananya Verma,Mathematics,2026-10-03,Absent
+S003,Rohan Mehta,Mathematics,2026-10-03,Present
+S004,Isha Gupta,Mathematics,2026-10-03,Present
+S005,Kabir Singh,Mathematics,2026-10-03,Present
+S006,Meera Nair,Mathematics,2026-10-03,Present
+S007,Arjun Rao,Mathematics,2026-10-03,Absent
+S008,Diya Kapoor,Mathematics,2026-10-03,Present
+S009,Vivaan Das,Mathematics,2026-10-03,Present
+S010,Sara Khan,Mathematics,2026-10-03,Present
+S001,Aarav Sharma,Computer Fundamentals,2026-10-05,Present
+S002,Ananya Verma,Computer Fundamentals,2026-10-05,Present
+S003,Rohan Mehta,Computer Fundamentals,2026-10-05,Absent
+S004,Isha Gupta,Computer Fundamentals,2026-10-05,Present
+S005,Kabir Singh,Computer Fundamentals,2026-10-05,Present
+S006,Meera Nair,Computer Fundamentals,2026-10-05,Present
+S007,Arjun Rao,Computer Fundamentals,2026-10-05,Present
+S008,Diya Kapoor,Computer Fundamentals,2026-10-05,Present
+S009,Vivaan Das,Computer Fundamentals,2026-10-05,Absent
+S010,Sara Khan,Computer Fundamentals,2026-10-05,Present
+S001,Aarav Sharma,English,2026-10-07,Absent
+S002,Ananya Verma,English,2026-10-07,Present
+S003,Rohan Mehta,English,2026-10-07,Present
+S004,Isha Gupta,English,2026-10-07,Present
+S005,Kabir Singh,English,2026-10-07,Present
+S006,Meera Nair,English,2026-10-07,Present
+S007,Arjun Rao,English,2026-10-07,Absent
+S008,Diya Kapoor,English,2026-10-07,Present
+S009,Vivaan Das,English,2026-10-07,Present
+S010,Sara Khan,English,2026-10-07,Present
+S001,Aarav Sharma,Data Analytics,2026-10-09,Present
+S002,Ananya Verma,Data Analytics,2026-10-09,Present
+S003,Rohan Mehta,Data Analytics,2026-10-09,Present
+S004,Isha Gupta,Data Analytics,2026-10-09,Absent
+S005,Kabir Singh,Data Analytics,2026-10-09,Present
+S006,Meera Nair,Data Analytics,2026-10-09,Present
+S007,Arjun Rao,Data Analytics,2026-10-09,Present
+S008,Diya Kapoor,Data Analytics,2026-10-09,Present
+S009,Vivaan Das,Data Analytics,2026-10-09,Absent
+S010,Sara Khan,Data Analytics,2026-10-09,Present
+S001,Aarav Sharma,Python,2026-10-11,Present
+S002,Ananya Verma,Python,2026-10-11,Present
+S003,Rohan Mehta,Python,2026-10-11,Absent
+S004,Isha Gupta,Python,2026-10-11,Present
+S005,Kabir Singh,Python,2026-10-11,Present
+S006,Meera Nair,Python,2026-10-11,Absent
+S007,Arjun Rao,Python,2026-10-11,Present
+S008,Diya Kapoor,Python,2026-10-11,Present
+S009,Vivaan Das,Python,2026-10-11,Present
+S010,Sara Khan,Python,2026-10-11,Absent
+S001,Aarav Sharma,Mathematics,2026-10-13,Present
+S002,Ananya Verma,Mathematics,2026-10-13,Absent
+S003,Rohan Mehta,Mathematics,2026-10-13,Present
+S004,Isha Gupta,Mathematics,2026-10-13,Present
+S005,Kabir Singh,Mathematics,2026-10-13,Present
+S006,Meera Nair,Mathematics,2026-10-13,Present
+S007,Arjun Rao,Mathematics,2026-10-13,Present
+S008,Diya Kapoor,Mathematics,2026-10-13,Absent
+S009,Vivaan Das,Mathematics,2026-10-13,Present
+S010,Sara Khan,Mathematics,2026-10-13,Present
+S001,Aarav Sharma,Computer Fundamentals,2026-10-15,Present
+S002,Ananya Verma,Computer Fundamentals,2026-10-15,Present
+S003,Rohan Mehta,Computer Fundamentals,2026-10-15,Present
+S004,Isha Gupta,Computer Fundamentals,2026-10-15,Present
+S005,Kabir Singh,Computer Fundamentals,2026-10-15,Absent
+S006,Meera Nair,Computer Fundamentals,2026-10-15,Present
+S007,Arjun Rao,Computer Fundamentals,2026-10-15,Present
+S008,Diya Kapoor,Computer Fundamentals,2026-10-15,Present
+S009,Vivaan Das,Computer Fundamentals,2026-10-15,Present
+S010,Sara Khan,Computer Fundamentals,2026-10-15,Absent
+S001,Aarav Sharma,English,2026-10-17,Present
+S002,Ananya Verma,English,2026-10-17,Present
+S003,Rohan Mehta,English,2026-10-17,Present
+S004,Isha Gupta,English,2026-10-17,Present
+S005,Kabir Singh,English,2026-10-17,Present
+S006,Meera Nair,English,2026-10-17,Present
+S007,Arjun Rao,English,2026-10-17,Absent
+S008,Diya Kapoor,English,2026-10-17,Present
+S009,Vivaan Das,English,2026-10-17,Present
+S010,Sara Khan,English,2026-10-17,Present
+S001,Aarav Sharma,Data Analytics,2026-10-19,Present
+S002,Ananya Verma,Data Analytics,2026-10-19,Present
+S003,Rohan Mehta,Data Analytics,2026-10-19,Absent
+S004,Isha Gupta,Data Analytics,2026-10-19,Present
+S005,Kabir Singh,Data Analytics,2026-10-19,Present
+S006,Meera Nair,Data Analytics,2026-10-19,Present
+S007,Arjun Rao,Data Analytics,2026-10-19,Present
+S008,Diya Kapoor,Data Analytics,2026-10-19,Present
+S009,Vivaan Das,Data Analytics,2026-10-19,Present
+S010,Sara Khan,Data Analytics,2026-10-19,Absent
